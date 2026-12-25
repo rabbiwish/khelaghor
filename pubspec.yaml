@@ -1,0 +1,39 @@
+name: khelaghor
+description: "খেলাঘর: চোর-ডাকাত-পুলিশ, লুডু, ষোলো গুটি আর আরও দেশি খেলা এক জায়গায়।"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  audioplayers: ^6.8.1
+  flutter:
+    sdk: flutter
+  http: ^1.7.0
+  material_ui: ^1.14.0
+  share_plus: ^13.3.1
+  shared_preferences: ^2.5.6
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/snd/
+  fonts:
+    - family: Atma
+      fonts:
+        - asset: assets/fonts/Atma-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Atma-Bold.ttf
+          weight: 700
+    - family: Siliguri
+      fonts:
+        - asset: assets/fonts/HindSiliguri-Regular.ttf
+        - asset: assets/fonts/HindSiliguri-SemiBold.ttf
+          weight: 600

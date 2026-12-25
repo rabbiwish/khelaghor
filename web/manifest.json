@@ -1,0 +1,11 @@
+{
+  "name": "খেলাঘর", "short_name": "খেলাঘর", "lang": "bn", "id": "/", "start_url": "/", "scope": "/",
+  "display": "standalone", "background_color": "#2d6a58", "theme_color": "#2d6a58", "orientation": "any",
+  "description": "এক খাতায় বারোটা দেশি খেলা",
+  "icons": [
+    {"src": "icons/Icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/Icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/Icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/Icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

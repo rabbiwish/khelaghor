@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="চোর-ডাকাত-পুলিশ, লুডু, ষোলো গুটি, বাঘবন্দি, ক্যারম আর আরও দেশি খেলা এক জায়গায়। বন্ধুদের সঙ্গে অনলাইনে খেলো।">
+  <meta name="theme-color" content="#2d6a58">
+  <meta property="og:title" content="খেলাঘর">
+  <meta property="og:description" content="এক খাতায় বারোটা খেলা। এসো, একসঙ্গে খেলি!">
+  <meta property="og:image" content="https://chor-dakat-police.vercel.app/icons/Icon-512.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="খেলাঘর">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <title>খেলাঘর</title>
+  <style>
+    html,body{margin:0;height:100%;background:#2d6a58;overscroll-behavior:none}
+    #wait{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#fff;font:600 18px/1.5 sans-serif}
+    #wait img{width:112px;border-radius:24px}
+  </style>
+</head>
+<body>
+  <div id="wait"><img src="icons/Icon-192.png" alt=""><span>খেলাঘর খুলছে…</span></div>
+  <script>addEventListener('flutter-first-frame',function(){document.getElementById('wait').remove()});</script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
